@@ -337,6 +337,27 @@ function buildBlogCardsSection(posts, opts) {
   );
 }
 
+function extractRecentJobs(html) {
+  var saved = [];
+  var next = html.replace(/<section\b[^>]*\brecent-job\b[^>]*>[\s\S]*?<\/section>/gi, function (block) {
+    var token = '<!--RECENT-JOB-' + saved.length + '-->';
+    saved.push(block);
+    return token;
+  });
+  return { html: next, saved: saved };
+}
+
+function restoreRecentJobs(html, saved) {
+  saved.forEach(function (block, i) {
+    var token = '<!--RECENT-JOB-' + i + '-->';
+    if (html.indexOf(token) === -1) {
+      throw new Error('build patch removed a recent-job section');
+    }
+    html = html.replace(token, block);
+  });
+  return html;
+}
+
 function patchBlogCards(html, name) {
   if (name === 'blog.html' || name === 'trailer-maintenance.html') return html;
   if (!BLOG_CARD_FILES[name]) return html;
@@ -381,6 +402,11 @@ function patchFile(file) {
   var html = fs.readFileSync(file, 'utf8');
   var orig = html;
   var name = path.basename(file);
+  // recent-job sections are hand-written job copy. Pull them out before the
+  // blog-card rewrite. An earlier city regex started at the first <section>
+  // and overwrote town pages, including local copy that was not a blog card.
+  var shielded = extractRecentJobs(html);
+  html = shielded.html;
   html = patchClassYear(html);
   html = patchFooter(html);
   html = patchBlogCards(html, name);
@@ -422,6 +448,8 @@ function patchFile(file) {
     });
   }
 
+  html = restoreRecentJobs(html, shielded.saved);
+
   if (html !== orig) {
     fs.writeFileSync(file, html);
     return true;
@@ -442,6 +470,8 @@ if (require.main === module) {
 
 module.exports = {
   patchBlogCards: patchBlogCards,
+  extractRecentJobs: extractRecentJobs,
+  restoreRecentJobs: restoreRecentJobs,
   buildBlogCardsSection: buildBlogCardsSection,
   loadBlogs: loadBlogs,
   HOME_LD: HOME_LD,
