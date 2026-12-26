@@ -10,17 +10,18 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/site.css">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="/js/ga4.js"></script>
+<script src="/js/consent.js"></script>
 <style>
 .legal{max-width:760px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
 .legal h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:1rem;}
+.legal h2{font-size:1.8rem;margin:2rem 0 0.6rem;}
 .legal p,.legal li{font-size:1.05rem;line-height:1.75;color:#333;margin-bottom:0.9rem;}
 .legal ul{margin:0 0 1rem 1.2rem;}
+.legal .updated{color:#555;font-size:0.95rem;}
 </style>
 <style>.skip-link{position:fixed;left:1rem;top:0.55rem;transform:translateY(-160%);background:#f0c040;color:#0d0d0d;padding:0.65rem 1rem;z-index:10001;font-weight:800;border-radius:4px;text-decoration:none;}.skip-link:focus{transform:translateY(0);outline:3px solid #0d0d0d;}.form-consent{font-size:0.75rem;color:#555;line-height:1.5;margin-top:0.75rem;}</style>
 </head>
 <body>
-<!-- DRAFT – pending owner review -->
 <a class="skip-link" href="#main">Skip to content</a>
 <nav>
   <a href="/" class="nav-logo-text">TRASH <span>TITANS</span></a>
@@ -33,17 +34,22 @@
   <button class="hamburger" onclick="document.getElementById('navMenu').classList.toggle('open')" aria-label="Open menu"><span></span><span></span><span></span></button>
 </nav>
 <main id="main">
-  <p class="draft-note" role="note">DRAFT – pending owner review</p>
   <article class="legal">
     <h1>Accessibility</h1>
-    <p>I'm Lawson. I want this site to work if you use a keyboard, a phone, or a screen reader. This note is short, and it is still a draft until I review it.</p>
+    <p class="updated">Last updated: December 26, 2026</p>
+    <p>I'm Lawson. I want everyone to be able to use this site, including people who use a keyboard, a phone, a screen reader, or other assistive technology.</p>
+    <h2>My commitment</h2>
+    <p>I'm working toward making tntrashtitans.com meet the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA. I review the site as it changes and fix problems as I find them.</p>
+    <h2>What's in place now</h2>
     <ul>
-      <li>Every page has a skip-to-content link.</li>
-      <li>The main content of each page is marked so you can jump to it.</li>
-      <li>Quote forms have labels on the name, phone, email, city, service, and details fields.</li>
-      <li>The phone number is a real call link: <a href="tel:6159879876">615-987-9876</a>.</li>
+      <li>Every page has a "Skip to content" link, so keyboard and screen reader users can jump past the menu.</li>
+      <li>Each page marks its main content, navigation, and footer, so assistive technology can move between them.</li>
+      <li>Quote forms show a label for each field: name, phone, email, city, service, and details.</li>
+      <li>Phone numbers are real call links, so tapping <a href="tel:6159879876">615-987-9876</a> starts a call.</li>
+      <li>Photos have text descriptions.</li>
     </ul>
-    <p>If a page gets in your way, call or text that number or email <a href="mailto:TNTrashTitans@gmail.com">TNTrashTitans@gmail.com</a> and tell me which page. I will take the quote by phone, text, or email either way.</p>
+    <h2>If something gets in your way</h2>
+    <p>If any part of this site is hard to use, call or text <a href="tel:6159879876">615-987-9876</a> or email <a href="mailto:TNTrashTitans@gmail.com">TNTrashTitans@gmail.com</a>. Tell me which page and what happened, and I'll work on fixing it. You don't need the website to get a quote. I can take your quote by phone, text, or email.</p>
   </article>
 </main>
 <footer>
@@ -54,6 +60,7 @@
     <a class="footer-legal" href="/privacy">Privacy</a>
     <a href="/terms">Terms</a>
     <a href="/accessibility">Accessibility</a>
+    <button type="button" class="cookie-settings-btn" data-cookie-settings>Cookie settings</button>
     <a href="tel:6159879876">615-987-9876</a>
   </div>
   <div class="footer-bottom">&copy; <span class="js-year">2026</span> Trash Titans Junk Removal &middot; Murfreesboro, TN</div>

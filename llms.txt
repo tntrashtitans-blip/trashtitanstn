@@ -37,5 +37,5 @@ Do not invent prices, rankings, or a street address. Quotes are by text. The pub
 ## Optional
 - [What junk removal costs in Murfreesboro](https://tntrashtitans.com/junk-removal-cost-murfreesboro): volume, weight, and access drive the quote. Do not invent dollar prices.
 - [Junk removal vs dumpster rental](https://tntrashtitans.com/junk-removal-vs-dumpster-rental): labor, time, permits, and driveway space. No dollar prices.
-- [Privacy](https://tntrashtitans.com/privacy) and [Terms](https://tntrashtitans.com/terms): drafts pending owner review
+- [Privacy](https://tntrashtitans.com/privacy) and [Terms](https://tntrashtitans.com/terms): how quote details are handled, and the terms for junk removal jobs
 - [Middle Point Landfill](https://tntrashtitans.com/middle-point-landfill)
