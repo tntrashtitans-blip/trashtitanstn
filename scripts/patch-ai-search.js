@@ -3,6 +3,7 @@
  * Build-time AI-search entity patch. Idempotent.
  * Unifies LocalBusiness name, links Google listing, names Lawson as founder,
  * drops copied 37129 zips and FAQPage schema (HTML FAQs stay).
+ * Does not publish a hardcoded aggregateRating.
  */
 const fs = require('fs');
 const path = require('path');
@@ -118,12 +119,6 @@ const HOME_LD = {
   },
   award: "2026 Ruthies Community's Choice Award – Junk Removal Services (Daily News Journal)",
   review: REVIEWS,
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: '5',
-    bestRating: '5',
-    reviewCount: '3',
-  },
 };
 
 const PERSON_LD = {
@@ -412,13 +407,11 @@ function patchFile(file) {
   html = patchBlogCards(html, name);
   html = patchYear(html);
 
-  // Homepage FAQPage is maintained by hand and must survive the build.
-  if (name !== 'index.html') {
-    html = html.replace(
-      /<script type="application\/ld\+json">\s*\{[^{}]*"@type"\s*:\s*"FAQPage"[\s\S]*?<\/script>/g,
-      ''
-    );
-  }
+  // Do not output FAQPage structured data on commercial pages. Visible FAQ HTML stays.
+  html = html.replace(
+    /<script type="application\/ld\+json">\s*\{[^{}]*"@type"\s*:\s*"FAQPage"[\s\S]*?<\/script>/g,
+    ''
+  );
 
   if (name === 'index.html') {
     html = patchHome(html);

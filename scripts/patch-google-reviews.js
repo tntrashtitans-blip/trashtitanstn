@@ -19,10 +19,17 @@ const NEW_STATS =
   '<div style="text-align:center;flex-shrink:0;"><div data-google-live data-google-stat hidden><div style="font-family:\'Bebas Neue\',sans-serif;font-size:2.8rem;color:#fbbc04;line-height:1;" data-google-rating></div><div style="color:#fbbc04;font-size:0.9rem;letter-spacing:1px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div style="font-size:0.68rem;color:rgba(255,255,255,0.45);margin-top:0.2rem;text-transform:uppercase;letter-spacing:0.05em;"><span data-google-count></span> Google Reviews</div></div><div data-google-fallback><div style="font-family:\'Bebas Neue\',sans-serif;font-size:1.45rem;color:#fbbc04;line-height:1.1;">Google reviews</div><div style="color:#fbbc04;font-size:0.9rem;letter-spacing:1px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div></div>';
 
 function stripStaleRating(html) {
-  return html.replace(
-    /,\s*"aggregateRating"\s*:\s*\{\s*"@type"\s*:\s*"AggregateRating"[^}]*"reviewCount"\s*:\s*"7"\s*\}/g,
+  // Live review counts are not reliably available at build time. Never publish a
+  // hardcoded aggregateRating (including the old 7-count or 3-count blocks).
+  html = html.replace(
+    /,\s*"aggregateRating"\s*:\s*\{\s*"@type"\s*:\s*"AggregateRating"[^}]*\}/g,
     ''
   );
+  html = html.replace(
+    /"aggregateRating"\s*:\s*\{\s*"@type"\s*:\s*"AggregateRating"[^}]*\}\s*,/g,
+    ''
+  );
+  return html;
 }
 
 function ensureHiddenCss(html) {

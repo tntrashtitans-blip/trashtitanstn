@@ -84,12 +84,8 @@
       var changed = false;
       nodes.forEach(function (node) {
         if (!node || !node.aggregateRating) return;
-        var n = Number(node.aggregateRating.reviewCount);
-        var r = Number(node.aggregateRating.ratingValue);
-        if (n === 7 && r === 5) {
-          delete node.aggregateRating;
-          changed = true;
-        }
+        delete node.aggregateRating;
+        changed = true;
       });
       if (changed) {
         script.textContent = JSON.stringify(Array.isArray(data) ? nodes : nodes[0]);
