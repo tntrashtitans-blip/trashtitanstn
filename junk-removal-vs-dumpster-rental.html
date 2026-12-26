@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="/css/site.css">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Junk Removal vs Dumpster Rental","description":"Labor, time, permits, and driveway space. How Trash Titans thinks about junk removal versus a dumpster or doing it yourself.","author":{"@type":"Person","name":"Lawson Gregory"},"publisher":{"@type":"Organization","name":"Trash Titans","url":"https://tntrashtitans.com"},"mainEntityOfPage":"https://tntrashtitans.com/junk-removal-vs-dumpster-rental","datePublished":"2026-11-23","dateModified":"2026-11-23"}</script>
-<script src="/js/ga4.js"></script>
+<script src="/js/consent.js"></script>
 <style>
 .article{max-width:760px;margin:0 auto;padding:7rem 1.5rem 3rem;}
 .article h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.02;margin-bottom:1rem;}
@@ -105,22 +105,22 @@
       <p>Same form I use on the rest of the site. A photo in the details helps.</p>
       <form name="quote-junk-removal-vs-dumpster-rental" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="quote-junk-removal-vs-dumpster-rental">
-        <p hidden><label>Do not fill: <input name="bot-field"></label></p>
+        <p hidden><label for="quote-junk-removal-vs-dumpster-rental-bot-field">Do not fill: <input name="bot-field" id="quote-junk-removal-vs-dumpster-rental-bot-field"></label></p>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.9rem;">
-          <div class="form-group"><label>First Name *</label><input type="text" name="first_name" required></div>
-          <div class="form-group"><label>Last Name *</label><input type="text" name="last_name" required></div>
+          <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-first_name">First Name *</label><input type="text" name="first_name" required id="quote-junk-removal-vs-dumpster-rental-first_name"></div>
+          <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-last_name">Last Name *</label><input type="text" name="last_name" required id="quote-junk-removal-vs-dumpster-rental-last_name"></div>
         </div>
-        <div class="form-group"><label>Phone *</label><input type="tel" name="phone" required></div>
-        <div class="form-group"><label>Email *</label><input type="email" name="email" required></div>
-        <div class="form-group"><label>City *</label>
-          <select name="city" required><option value="">Select your city...</option><option>Murfreesboro</option><option>Lascassas</option><option>Smyrna</option><option>LaVergne</option><option>Nashville</option><option>Nolensville</option><option>Franklin</option><option>Lebanon</option><option>Mt. Juliet</option><option>Other</option></select>
+        <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-phone">Phone *</label><input type="tel" name="phone" required id="quote-junk-removal-vs-dumpster-rental-phone"></div>
+        <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-email">Email *</label><input type="email" name="email" required id="quote-junk-removal-vs-dumpster-rental-email"></div>
+        <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-city">City *</label>
+          <select name="city" required id="quote-junk-removal-vs-dumpster-rental-city"><option value="">Select your city...</option><option>Murfreesboro</option><option>Lascassas</option><option>Smyrna</option><option>LaVergne</option><option>Nashville</option><option>Nolensville</option><option>Franklin</option><option>Lebanon</option><option>Mt. Juliet</option><option>Other</option></select>
         </div>
-        <div class="form-group"><label>What needs to go? *</label>
-          <select name="service" required><option value="">Select a service...</option><option>Household junk</option><option>Furniture removal</option><option>Appliance removal</option><option>Garage cleanout</option><option>Estate cleanout</option><option>Commercial cleanout</option><option>Curbside pickup</option><option>Construction or renovation debris</option><option>Storm cleanup</option><option>Yard debris</option><option>Other / Not sure</option></select>
+        <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-service">What needs to go? *</label>
+          <select name="service" required id="quote-junk-removal-vs-dumpster-rental-service"><option value="">Select a service...</option><option>Household junk</option><option>Furniture removal</option><option>Appliance removal</option><option>Garage cleanout</option><option>Estate cleanout</option><option>Commercial cleanout</option><option>Curbside pickup</option><option>Construction or renovation debris</option><option>Storm cleanup</option><option>Yard debris</option><option>Other / Not sure</option></select>
         </div>
-        <div class="form-group"><label>Details</label><textarea name="details" placeholder="What is it, about how much, and is it inside or at the curb?"></textarea></div>
+        <div class="form-group"><label for="quote-junk-removal-vs-dumpster-rental-details">Details</label><textarea name="details" placeholder="What is it, about how much, and is it inside or at the curb?" id="quote-junk-removal-vs-dumpster-rental-details"></textarea></div>
         <button class="form-submit" type="submit">Request My Free Quote</button>
-        <p class="form-consent">By submitting, you agree to be contacted about your quote by call, text or email. <a href="/privacy">See our Privacy Policy</a>.</p>
+        <p class="form-consent">By submitting, you agree to be contacted about your quote by call, text, or email. Message and data rates may apply. Reply STOP to opt out of texts. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</p>
       </form>
     </div>
   </div>
@@ -135,7 +135,7 @@
     <a href="/#contact">Free Quote</a>
     <a class="footer-legal" href="/privacy">Privacy</a>
     <a href="/terms">Terms</a>
-    <a href="/accessibility">Accessibility</a>
+    <a href="/accessibility">Accessibility</a> <button type="button" class="cookie-settings-btn" data-cookie-settings>Cookie settings</button>
     <a href="tel:6159879876">615-987-9876</a>
   </div>
   <div class="footer-areas">Proudly serving: <a href="/murfreesboro" style="color:inherit;text-decoration:none;">Murfreesboro</a> &middot; <a href="/lascassas" style="color:inherit;text-decoration:none;">Lascassas</a> &middot; Nashville &middot; Smyrna &middot; LaVergne &middot; Nolensville &middot; Franklin &middot; Lebanon &middot; Mt. Juliet</div>

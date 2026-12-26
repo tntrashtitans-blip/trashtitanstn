@@ -137,22 +137,22 @@
       <h3 style="font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:#0d0d0d;margin-bottom:0.4rem;">Get Your Free Quote</h3>
       <p style="color:#666;font-size:0.95rem;margin-bottom:1.2rem;">Tell me what needs to go. I will answer with a straight price.</p>
       <input type="hidden" name="form-name" value="quote-lascassas" />
-      <p style="display:none;"><label>Do not fill: <input name="bot-field" /></label></p>
+      <p style="display:none;"><label for="quote-lascassas-bot-field">Do not fill: <input name="bot-field"  id="quote-lascassas-bot-field" /></label></p>
       <div class="quote-name-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem;">
-        <div><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">First Name *</label><input type="text" name="first_name" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" /></div>
-        <div><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">Last Name *</label><input type="text" name="last_name" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" /></div>
+        <div><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-first_name">First Name *</label><input type="text" name="first_name" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"  id="quote-lascassas-first_name" /></div>
+        <div><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-last_name">Last Name *</label><input type="text" name="last_name" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"  id="quote-lascassas-last_name" /></div>
       </div>
-      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">Phone *</label><input type="tel" name="phone" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" /></div>
-      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">Email *</label><input type="email" name="email" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" /></div>
-      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">City *</label>
-        <select name="city" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"><option value="">Select your city...</option><option>Murfreesboro</option><option selected>Lascassas</option><option>Smyrna</option><option>LaVergne</option><option>Nashville</option><option>Nolensville</option><option>Franklin</option><option>Lebanon</option><option>Mt. Juliet</option><option>Other</option></select>
+      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-phone">Phone *</label><input type="tel" name="phone" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"  id="quote-lascassas-phone" /></div>
+      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-email">Email *</label><input type="email" name="email" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"  id="quote-lascassas-email" /></div>
+      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-city">City *</label>
+        <select name="city" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" id="quote-lascassas-city"><option value="">Select your city...</option><option>Murfreesboro</option><option selected>Lascassas</option><option>Smyrna</option><option>LaVergne</option><option>Nashville</option><option>Nolensville</option><option>Franklin</option><option>Lebanon</option><option>Mt. Juliet</option><option>Other</option></select>
       </div>
-      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">What needs to go? *</label>
-        <select name="service" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"><option value="">Select a service...</option><option>Household junk</option><option>Furniture removal</option><option>Appliance removal</option><option>Garage cleanout</option><option>Estate cleanout</option><option>Commercial cleanout</option><option>Curbside pickup</option><option>Construction or renovation debris</option><option>Storm cleanup</option><option>Yard debris</option><option>Other / Not sure</option></select>
+      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-service">What needs to go? *</label>
+        <select name="service" required style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" id="quote-lascassas-service"><option value="">Select a service...</option><option>Household junk</option><option>Furniture removal</option><option>Appliance removal</option><option>Garage cleanout</option><option>Estate cleanout</option><option>Commercial cleanout</option><option>Curbside pickup</option><option>Construction or renovation debris</option><option>Storm cleanup</option><option>Yard debris</option><option>Other / Not sure</option></select>
       </div>
-      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;">Details</label><textarea name="details" rows="4" style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;"></textarea></div>
+      <div style="margin-bottom:1rem;"><label style="display:block;font-size:0.74rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#444;margin-bottom:0.4rem;" for="quote-lascassas-details">Details</label><textarea name="details" rows="4" style="width:100%;background:#fff;border:1.5px solid #ddd;border-radius:6px;padding:0.8rem 1rem;color:#111;font-size:1rem;" id="quote-lascassas-details"></textarea></div>
       <button type="submit" style="width:100%;background:#336f2f;color:#fff;font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:0.08em;padding:0.9rem;border:none;border-radius:6px;cursor:pointer;">Request My Free Quote</button>
-      <p class="form-consent" style="font-size:0.75rem;color:#555;line-height:1.5;margin-top:0.75rem;">By submitting, you agree to be contacted about your quote by call, text or email. <a href="/privacy">See our Privacy Policy</a>.</p>
+      <p class="form-consent" style="font-size:0.75rem;color:#555;line-height:1.5;margin-top:0.75rem;">By submitting, you agree to be contacted about your quote by call, text, or email. Message and data rates may apply. Reply STOP to opt out of texts. See our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms</a>.</p>
     </form>
   </div>
 </section>
@@ -185,7 +185,7 @@
       <a href="#quote" style="color:#c8a84b;text-decoration:none;font-size:0.8rem;font-weight:700;">Get a Quote</a>
       <a class="footer-legal" href="/privacy" style="color:#aaa;text-decoration:none;font-size:0.8rem;">Privacy</a>
       <a href="/terms" style="color:#aaa;text-decoration:none;font-size:0.8rem;">Terms</a>
-      <a href="/accessibility" style="color:#aaa;text-decoration:none;font-size:0.8rem;">Accessibility</a>
+      <a href="/accessibility" style="color:#aaa;text-decoration:none;font-size:0.8rem;">Accessibility</a> <button type="button" class="cookie-settings-btn" data-cookie-settings>Cookie settings</button>
     </div>
   </div>
   <div style="max-width:960px;margin:2rem auto 0;border-top:1px solid #1a1a1a;padding-top:1.5rem;">
@@ -196,7 +196,7 @@
   <a href="tel:6159879876" class="sticky-call">&#128222; Call Now</a>
   <a href="#quote" class="sticky-quote">&#128203; Free Quote</a>
 </div>
-<script src="/js/ga4.js"></script>
+<script src="/js/consent.js"></script>
 <script>document.querySelectorAll('#navMenu a').forEach(a => a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('open')));</script>
 </body>
 </html>
